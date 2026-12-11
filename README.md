@@ -1,5 +1,7 @@
 # BriefCheck
 
+> **Maintenance moved to Hackathon Lab 2026.** Use the [maintained source](https://github.com/fuyoupeng2007/hackathon-lab-2026/tree/main/projects/briefcheck) and the [current demo](https://fuyoupeng2007.github.io/hackathon-lab-2026/projects/briefcheck/). This repository and its original demo are kept for existing links.
+
 An offline acceptance workspace for freelancers. Turn an English or Chinese client brief into a source-backed checklist, clarify competing terms, retain edits across revisions, and export a portable client document.
 
 ## Try it
